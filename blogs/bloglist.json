@@ -153,6 +153,14 @@
 			"contentUrl": "the_espionage_project-tep_status_update_2",
 			"trueUrl" : "./blogs/the_espionage_project/tep_status_update_2.html",
 			"thumbnailUrl": "./res/blogImages/tepThumb2.jpg"
+		},
+		{
+			"title" : "TEP Status Update #3",
+			"description" : "A year into our new vision",
+			"date" : "12/24/26",
+			"contentUrl": "the_espionage_project-tep_status_update_3",
+			"trueUrl" : "./blogs/the_espionage_project/tep_status_update_3.html",
+			"thumbnailUrl": "./res/blogImages/tepThumb3.jpg"
 		}
 	]
 }
